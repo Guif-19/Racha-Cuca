@@ -1,0 +1,11 @@
+/build*/
+/game_input.txt
+/game_stdout.txt
+/game_stderr.txt
+/test_image.bmp
+/test_history.txt
+/test_bad_history.txt
+/historico_rc216.txt
+*.exe
+*.obj
+*.dll
